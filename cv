@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Muhammad Marka Maulana</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #003366;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+    header p {
+      margin: 5px 0;
+    }
+    .container {
+      width: 80%;
+      margin: 20px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      border-bottom: 2px solid #003366;
+      padding-bottom: 5px;
+      color: #003366;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin-bottom: 8px;
+    }
+    .skills span {
+      display: inline-block;
+      background: #003366;
+      color: #fff;
+      padding: 5px 10px;
+      border-radius: 5px;
+      margin: 3px;
+    }
+    footer {
+      text-align: center;
+      background: #003366;
+      color: #fff;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Muhammad Marka Maulana</h1>
+    <p>Fresh Graduate - Teknik jaringan komputer dan telekomunikasi</p>
+    <p>Tenggarong | +62 89677003981 | markamaulana09@gmail.com</p>
+  </header>
+
+  <div class="container">
+    <h2>Ringkasan</h2>
+    <p>Lulusan SMK Wikrama 1 Garut jurusan Teknik Komputer dan Jaringan. Memiliki pemahaman dasar dalam desain jaringan, konfigurasi, serta troubleshooting dengan pengalaman praktik dalam mengelola router, switch, dan server. Terampil dalam jaringan kabel maupun nirkabel, serta memahami dasar-dasar keamanan jaringan dan virtualisasi.</p>
+
+    <h2>Pengalaman</h2>
+    <ul>
+      <li>
+        <strong>Simulasi Mikrotik (Agustus 2024)</strong><br>
+        ● Konfigurasi IP, static routing, dan manajemen bandwidth.<br>
+        ● Implementasi firewall, NAT, dan keamanan jaringan.<br>
+        ● Pengalaman troubleshooting jaringan berbasis Mikrotik.
+      </li>
+      <li>
+        <strong>Aguna Course (Januari 2025)</strong><br>
+        ● Belajar konsep dasar jaringan (OSI, IP Addressing, Subnetting).<br>
+        ● Konfigurasi dasar switch & router.<br>
+        ● Eksplorasi protokol utama (TCP/IP, DNS, DHCP).
+      </li>
+    </ul>
+
+    <h2>Pendidikan</h2>
+    <p>SMK Wikrama 1 Garut (2024 – 2027) - Teknik Komputer & Jaringan</p>
+
+    <h2>Organisasi</h2>
+    <ul>
+      <li>OSMA (2024 - Sekarang)</li>
+      <li>Anggota Pramuka (2025 - Sekarang)</li>
+    </ul>
+
+    <h2>Sertifikasi</h2>
+    <ul>
+      <li>Linux Fundamental - Aguna Course (03 Feb 2025)</li>
+      <li>Python Fundamental - Aguna Course (04 Feb 2025)</li>
+    </ul>
+
+    <h2>Keterampilan</h2>
+    <div class="skills">
+      <span>Konfigurasi Jaringan</span>
+      <span>Troubleshooting LAN/WAN</span>
+      <span>Administrasi Server</span>
+      <span>Keamanan Jaringan Dasar</span>
+      <span>Pemasangan Kabel & Hardware</span>
+      <span>Komunikasi</span>
+      <span>Kerjasama Tim</span>
+      <span>Adaptasi & Belajar Berkelanjutan</span>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 | CV Online Muhammad Marka Maulana
+  </footer>
+
+  <script>
+    // Efek sederhana: highlight nama saat mouse hover
+    document.querySelector("header h1").addEventListener("mouseover", function(){
+      this.style.color = "#ffcc00";
+    });
+    document.querySelector("header h1").addEventListener("mouseout", function(){
+      this.style.color = "#fff";
+    });
+  </script>
+</body>
+</html>
